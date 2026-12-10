@@ -1,1 +1,1 @@
-<p align="center"><img width="500" height="350" alt="Image" src="kayout.webp" />
+<p align="center"><img width="500" height="400" alt="Image" src="kayout.webp" />
